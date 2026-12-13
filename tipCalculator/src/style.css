@@ -1,6 +1,7 @@
 *{
   box-sizing: border-box;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
 }
 body{
   background-color: green;
@@ -10,13 +11,15 @@ body{
 }
 .main{
   background-color: lightgreen;
-  padding: 30pt;
-  border-radius: 30pt;
-  height: 300pt;
+  padding: 20pt;
+  border-radius: 20pt;
+  /* height: 80%; */
   margin: 5pt;
   display: grid;
   align-items: center;
   place-content: center;
+  width: 90%;
+  max-width: 450px;
   
 }
 .main h3{
@@ -28,20 +31,23 @@ body{
 }
 .main2{
   display: flex;
-  gap: 8%;
+  gap: 10px;
   padding: 5pt;
   place-content: center;
+  flex-wrap: wrap;
 }
 input{
-  height:30pt;
+  flex: 1 1 150px;
   place-content: center;
   font-size: 17pt;
+  min-width: 0;
+  height: 45px;
 }
 .buttons{
   display: flex;
   place-content: center;
   margin: 5pt;
-  padding: 10pt;
+  padding: 5pt;
 }
 button{
   height: 30pt;
@@ -65,4 +71,9 @@ button{
 button:hover{
   cursor: pointer;
   background-color: green;
+}
+
+@media (max-width: 480px) {
+  .main h3 { font-size: 22pt; }
+  .screen p { font-size: 16pt; }
 }
