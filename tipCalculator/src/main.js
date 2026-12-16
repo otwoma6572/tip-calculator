@@ -17,3 +17,8 @@ calculate.addEventListener(("click"), function(){
    total.textContent= totalFinal;
   // console.log("testing developer")
 })
+inputPercent.addEventListener("keydown", function(event){
+  if(event.key==="Enter"){
+    calculate.click();
+  }
+})
