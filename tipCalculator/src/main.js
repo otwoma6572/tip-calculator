@@ -5,6 +5,7 @@ const inputPercent = document.getElementById("tipPercentage");
 const calculate = document.getElementById("bttn");
 const tip = document.getElementById("tipDisplay");
 const total = document.getElementById("totalDisplay");
+const clear = document.getElementById("clear");
 
 calculate.addEventListener(("click"), function(){
    const totalCalc = Number(inputTip.value);
@@ -21,4 +22,11 @@ inputPercent.addEventListener("keydown", function(event){
   if(event.key==="Enter"){
     calculate.click();
   }
+})
+
+clear.addEventListener("click", function(){
+  tip.textContent=0;
+  total.textContent=0;
+  inputTip.value="";
+  inputPercent.value="";
 })
