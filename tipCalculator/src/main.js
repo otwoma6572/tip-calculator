@@ -25,6 +25,7 @@ inputPercent.addEventListener("keydown", function(event){
 })
 
 clear.addEventListener("click", function(){
+  // console.log("testing button dev");
   tip.textContent=0;
   total.textContent=0;
   inputTip.value="";
